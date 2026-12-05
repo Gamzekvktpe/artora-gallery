@@ -1,0 +1,1324 @@
+/* =====================================
+   ARTORA - CONTEMPORARY ART GALLERY
+   Main Stylesheet
+===================================== */
+
+/* GENEL AYARLAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --dark: #171714;
+    --cream: #f6f4ef;
+    --white: #ffffff;
+    --gold: #b69b69;
+    --gray: #77756f;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--dark);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    display: block;
+    width: 100%;
+}
+
+/* HEADER */
+
+.header {
+    width: 100%;
+    background: var(--cream);
+    border-bottom: 1px solid #e7e3da;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    max-width: 1400px;
+    margin: auto;
+    padding: 22px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 34px;
+    list-style: none;
+}
+
+.nav-links a {
+    font-size: 13px;
+    font-weight: 500;
+    color: #55534e;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--gold);
+}
+
+.nav-button {
+    background: var(--dark);
+    color: white;
+    padding: 13px 22px;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.nav-button:hover {
+    background: var(--gold);
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+/* HERO SECTION */
+
+.hero {
+    max-width: 1400px;
+    margin: auto;
+    padding: 85px 6% 100px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.hero-content {
+    padding: 20px 0;
+}
+
+.eyebrow {
+    display: inline-block;
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(55px, 6vw, 86px);
+    line-height: 1.08;
+    font-weight: 500;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: var(--gold);
+    font-style: italic;
+}
+
+.hero-content > p {
+    color: var(--gray);
+    font-size: 15px;
+    max-width: 430px;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.btn-primary {
+    display: inline-block;
+    background: var(--dark);
+    color: white;
+    padding: 16px 27px;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: var(--gold);
+    transform: translateY(-3px);
+}
+
+.btn-secondary {
+    display: inline-block;
+    border: 1px solid #c9c4b9;
+    padding: 15px 25px;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.btn-secondary:hover {
+    background: var(--dark);
+    color: white;
+}
+
+.hero-info {
+    display: flex;
+    gap: 45px;
+    margin-top: 65px;
+    padding-top: 30px;
+    border-top: 1px solid #dedad1;
+}
+
+.hero-info div {
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-info strong {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.hero-info span {
+    font-size: 11px;
+    color: var(--gray);
+}
+
+/* HERO IMAGE */
+
+.hero-image {
+    position: relative;
+    height: 570px;
+    overflow: hidden;
+    background: #ded9cf;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s;
+}
+
+.hero-image:hover img {
+    transform: scale(1.04);
+}
+
+.image-label {
+    position: absolute;
+    bottom: 25px;
+    left: 25px;
+    right: 25px;
+    background: rgba(255, 255, 255, 0.93);
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+}
+
+.image-label span {
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.image-label strong {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    margin: 5px 0;
+}
+
+.image-label small {
+    font-size: 10px;
+    color: var(--gray);
+    letter-spacing: 1px;
+}
+
+/* FEATURED COLLECTION */
+
+.featured-section {
+    padding: 90px 6%;
+    background: #fff;
+}
+
+.section-heading {
+    max-width: 1250px;
+    margin: auto auto 45px;
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.section-heading .eyebrow {
+    margin-bottom: 10px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 43px;
+    font-weight: 500;
+}
+
+.view-all {
+    font-size: 12px;
+    border-bottom: 1px solid var(--gold);
+    padding-bottom: 5px;
+}
+
+.art-grid {
+    max-width: 1250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.art-card {
+    overflow: hidden;
+    background: var(--cream);
+}
+
+.art-card img {
+    height: 340px;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.art-card:hover img {
+    transform: scale(1.05);
+}
+
+.art-details {
+    padding: 22px;
+}
+
+.art-details span {
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.art-details h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    font-weight: 500;
+    margin: 8px 0;
+}
+
+.art-details p {
+    font-size: 12px;
+    color: var(--gray);
+}
+
+/* ARTIST BANNER */
+
+.artist-banner {
+    margin: 90px 6%;
+    min-height: 420px;
+    padding: 70px;
+    background: var(--dark);
+    color: white;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.artist-banner > div {
+    position: relative;
+    z-index: 1;
+    max-width: 600px;
+}
+
+.artist-banner h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    font-weight: 400;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.artist-banner p {
+    color: #c2beb5;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+/* FOOTER */
+
+.footer {
+    padding: 55px 6%;
+    background: #11110f;
+    color: white;
+    text-align: center;
+}
+
+.footer .logo {
+    display: inline-block;
+    margin-bottom: 12px;
+}
+
+.footer p {
+    color: #aaa69d;
+    font-size: 12px;
+    margin: 8px 0;
+}
+
+.footer .copyright {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #34332f;
+}
+
+/* TABLET */
+
+@media (max-width: 950px) {
+
+    .navbar {
+        padding: 18px 5%;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+    .hero {
+        gap: 30px;
+        padding-top: 60px;
+    }
+
+    .hero-image {
+        height: 450px;
+    }
+
+    .hero-info {
+        gap: 25px;
+    }
+
+    .art-grid {
+        gap: 18px;
+    }
+
+    .art-card img {
+        height: 260px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+    .navbar {
+        padding: 16px 5%;
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        font-size: 27px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+        gap: 0;
+        padding-top: 15px;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .nav-links li {
+        width: 100%;
+    }
+
+    .nav-links a {
+        display: block;
+        width: 100%;
+        padding: 12px 0;
+        font-size: 14px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 55px 6%;
+        gap: 35px;
+    }
+
+    .hero h1 {
+        font-size: 57px;
+    }
+
+    .hero-content > p {
+        font-size: 14px;
+    }
+
+    .hero-image {
+        height: 420px;
+    }
+
+    .hero-info {
+        gap: 20px;
+        justify-content: space-between;
+        margin-top: 40px;
+    }
+
+    .hero-info strong {
+        font-size: 25px;
+    }
+
+    .hero-info span {
+        font-size: 10px;
+    }
+
+    .featured-section {
+        padding: 60px 6%;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .section-heading h2 {
+        font-size: 34px;
+    }
+
+    .art-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .art-card img {
+        height: 320px;
+    }
+
+    .artist-banner {
+        margin: 55px 5%;
+        padding: 45px 25px;
+        min-height: 380px;
+    }
+
+    .artist-banner h2 {
+        font-size: 37px;
+    }
+
+    .footer {
+        padding: 45px 5%;
+    }
+}
+/* =====================================
+   ARTORA COLLECTION PAGE
+===================================== */
+
+.collection-hero {
+    padding: 85px 7% 65px;
+    text-align: center;
+    background: var(--cream);
+}
+
+.collection-hero .eyebrow {
+    margin-bottom: 18px;
+}
+
+.collection-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 6vw, 68px);
+    font-weight: 500;
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.collection-hero h1 span {
+    color: var(--gold);
+    font-style: italic;
+}
+
+.collection-hero p {
+    max-width: 580px;
+    margin: auto;
+    color: var(--gray);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.collection-section {
+    padding: 55px 7% 100px;
+    background: #fff;
+}
+
+.collection-toolbar {
+    max-width: 1250px;
+    margin: auto auto 55px;
+}
+
+.search-box {
+    max-width: 480px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid #dedad1;
+    padding: 15px 20px;
+    margin-bottom: 25px;
+}
+
+.search-box span {
+    font-size: 24px;
+    color: var(--gold);
+}
+
+.search-box input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-family: inherit;
+    font-size: 13px;
+}
+
+.filter-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.filter-btn {
+    border: 1px solid #dedad1;
+    background: transparent;
+    padding: 11px 20px;
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: var(--dark);
+    color: white;
+    border-color: var(--dark);
+}
+
+.collection-info {
+    max-width: 1250px;
+    margin: auto auto 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.collection-info h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 500;
+}
+
+.collection-info p {
+    color: var(--gray);
+    font-size: 12px;
+}
+
+.collection-grid {
+    max-width: 1250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 35px 25px;
+}
+
+.collection-card {
+    min-width: 0;
+    background: var(--cream);
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.collection-card:hover {
+    transform: translateY(-5px);
+}
+
+.collection-image {
+    height: 340px;
+    position: relative;
+    overflow: hidden;
+    background: #e8e3d9;
+}
+
+.collection-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.collection-card:hover .collection-image img {
+    transform: scale(1.05);
+}
+
+.favorite-btn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 50%;
+    background: white;
+    color: var(--dark);
+    font-size: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.favorite-btn:hover,
+.favorite-btn.active {
+    background: var(--dark);
+    color: white;
+}
+
+.collection-details {
+    padding: 22px;
+}
+
+.collection-details span {
+    color: var(--gold);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.collection-details h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    font-weight: 500;
+    margin: 8px 0;
+}
+
+.collection-details p {
+    color: var(--gray);
+    font-size: 12px;
+}
+
+.no-results {
+    text-align: center;
+    padding: 60px 20px;
+    color: var(--gray);
+}
+
+.no-results h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--dark);
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.no-results[hidden] {
+    display: none;
+}
+
+/* COLLECTION MOBILE */
+
+@media (max-width: 900px) {
+    .collection-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 650px) {
+    .collection-hero {
+        padding: 55px 6%;
+    }
+
+    .collection-hero h1 {
+        font-size: 43px;
+    }
+
+    .collection-section {
+        padding: 40px 5% 70px;
+    }
+
+    .collection-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .collection-image {
+        height: 350px;
+    }
+
+    .collection-info {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .collection-info h2 {
+        font-size: 27px;
+    }
+
+    .filter-buttons {
+        gap: 8px;
+    }
+
+    .filter-btn {
+        padding: 10px 13px;
+        font-size: 11px;
+    }
+}
+/* =====================================
+   ARTORA - ARTISTS PAGE
+===================================== */
+
+.artists-hero {
+    padding: 85px 7% 70px;
+    text-align: center;
+    background: var(--cream);
+}
+
+.artists-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 6vw, 68px);
+    font-weight: 500;
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.artists-hero h1 span {
+    color: var(--gold);
+    font-style: italic;
+}
+
+.artists-hero p {
+    max-width: 580px;
+    margin: auto;
+    color: var(--gray);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.artists-section {
+    padding: 75px 7% 100px;
+    background: #fff;
+}
+
+.artists-heading {
+    max-width: 1250px;
+    margin: 0 auto 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 20px;
+}
+
+.artists-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    font-weight: 500;
+}
+
+.artists-heading .eyebrow {
+    margin-bottom: 8px;
+}
+
+.artists-heading > p {
+    color: var(--gray);
+    font-size: 13px;
+}
+
+.artists-grid {
+    max-width: 1250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 35px 25px;
+}
+
+.artist-card {
+    background: var(--cream);
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.artist-card:hover {
+    transform: translateY(-6px);
+}
+
+.artist-image {
+    height: 350px;
+    overflow: hidden;
+    background: #e8e3d9;
+}
+
+.artist-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.artist-card:hover .artist-image img {
+    transform: scale(1.04);
+}
+
+.artist-info {
+    padding: 25px;
+}
+
+.artist-info span {
+    color: var(--gold);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.artist-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: 500;
+    margin: 9px 0;
+}
+
+.artist-info p {
+    color: var(--gray);
+    font-size: 13px;
+    line-height: 1.8;
+    min-height: 48px;
+}
+
+.artist-info a {
+    display: inline-block;
+    margin-top: 20px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid var(--gold);
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.artist-info a:hover {
+    color: var(--gold);
+}
+
+/* ARTISTS RESPONSIVE */
+
+@media (max-width: 900px) {
+    .artists-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .artist-image {
+        height: 300px;
+    }
+}
+
+@media (max-width: 650px) {
+    .artists-hero {
+        padding: 55px 6%;
+    }
+
+    .artists-hero h1 {
+        font-size: 42px;
+    }
+
+    .artists-section {
+        padding: 55px 5% 70px;
+    }
+
+    .artists-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .artists-heading h2 {
+        font-size: 34px;
+    }
+
+    .artists-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .artist-image {
+        height: 370px;
+    }
+}
+/* =====================================
+   ARTORA - ABOUT PAGE
+===================================== */
+
+.about-hero {
+    padding: 90px 7%;
+    text-align: center;
+    background: var(--cream);
+}
+
+.about-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 6vw, 68px);
+    font-weight: 500;
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+.about-hero h1 span {
+    color: var(--gold);
+    font-style: italic;
+}
+
+.about-hero p {
+    max-width: 600px;
+    margin: auto;
+    color: var(--gray);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.about-story {
+    padding: 90px 7%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 75px;
+    background: white;
+}
+
+.about-image {
+    height: 520px;
+    overflow: hidden;
+}
+
+.about-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.about-text h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 4vw, 46px);
+    font-weight: 500;
+    line-height: 1.3;
+    margin: 20px 0;
+}
+
+.about-text p {
+    color: var(--gray);
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 17px;
+}
+
+.about-values {
+    padding: 80px 7%;
+    background: var(--cream);
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.about-value-card {
+    padding: 40px 30px;
+    background: white;
+    border: 1px solid #eee9df;
+    transition: transform 0.3s;
+}
+
+.about-value-card:hover {
+    transform: translateY(-5px);
+}
+
+.about-value-card span {
+    color: var(--gold);
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.about-value-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    font-weight: 500;
+    margin: 20px 0 12px;
+}
+
+.about-value-card p {
+    color: var(--gray);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.about-quote {
+    padding: 100px 7%;
+    background: var(--dark);
+    color: white;
+    text-align: center;
+}
+
+.about-quote h2 {
+    max-width: 800px;
+    margin: 25px auto 35px;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 5vw, 50px);
+    font-weight: 400;
+    line-height: 1.4;
+}
+
+.about-quote .eyebrow {
+    color: var(--gold);
+}
+
+.about-quote .btn-primary {
+    display: inline-block;
+    padding: 15px 25px;
+    background: var(--gold);
+    color: var(--dark);
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.about-quote .btn-primary:hover {
+    background: white;
+}
+
+/* ABOUT MOBILE */
+
+@media (max-width: 800px) {
+
+    .about-story {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding: 60px 6%;
+    }
+
+    .about-image {
+        height: 380px;
+    }
+
+    .about-values {
+        grid-template-columns: 1fr;
+        padding: 55px 6%;
+    }
+
+    .about-hero {
+        padding: 60px 6%;
+    }
+
+    .about-quote {
+        padding: 75px 6%;
+    }
+}
+/* =====================================
+   ARTORA - CONTACT PAGE
+===================================== */
+
+.contact-hero {
+    padding: 85px 7%;
+    text-align: center;
+    background: var(--cream);
+}
+
+.contact-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 6vw, 68px);
+    font-weight: 500;
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+.contact-hero h1 span {
+    color: var(--gold);
+    font-style: italic;
+}
+
+.contact-hero p {
+    max-width: 570px;
+    margin: auto;
+    color: var(--gray);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.contact-section {
+    padding: 90px 7%;
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 80px;
+    background: white;
+}
+
+.contact-info h2,
+.contact-form-container h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    font-weight: 500;
+    margin: 20px 0;
+}
+
+.contact-info > p {
+    color: var(--gray);
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+.contact-detail {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.contact-detail > span {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    background: var(--cream);
+    color: var(--gold);
+    font-size: 22px;
+}
+
+.contact-detail h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.contact-detail p {
+    font-size: 13px;
+    color: var(--gray);
+}
+
+.contact-form-container {
+    padding: 40px;
+    background: var(--cream);
+}
+
+.contact-form-container h2 {
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 9px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #dedad1;
+    background: white;
+    outline: none;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    color: var(--dark);
+    transition: border 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--gold);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 130px;
+}
+
+.contact-submit {
+    width: 100%;
+    padding: 17px;
+    background: var(--dark);
+    color: white;
+    border: none;
+    font-family: inherit;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-submit:hover {
+    background: var(--gold);
+    color: var(--dark);
+}
+
+.form-message {
+    margin-top: 15px;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* CONTACT MOBILE */
+
+@media (max-width: 800px) {
+
+    .contact-hero {
+        padding: 60px 6%;
+    }
+
+    .contact-section {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 60px 6%;
+    }
+
+    .contact-form-container {
+        padding: 25px 20px;
+    }
+
+    .contact-info h2,
+    .contact-form-container h2 {
+        font-size: 29px;
+    }
+}

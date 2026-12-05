@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+
+<html lang="tr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>İletişim | ARTORA</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/script.js" defer></script>
+
+</head>
+
+<body>
+
+<header class="header">
+
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">ARTORA<span>.</span></a>
+
+        <button class="menu-toggle" id="menuToggle"
+
+            aria-label="Menüyü aç" aria-expanded="false">☰</button>
+
+        <ul class="nav-links" id="navLinks">
+
+            <li><a href="index.html">Ana Sayfa</a></li>
+
+            <li><a href="koleksiyon.html">Koleksiyon</a></li>
+
+            <li><a href="sanatcilar.html">Sanatçılar</a></li>
+
+            <li><a href="hakkimizda.html">Hakkımızda</a></li>
+
+            <li><a href="iletisim.html" class="active">İletişim</a></li>
+
+        </ul>
+
+        <a href="koleksiyon.html" class="nav-button">Koleksiyonu Keşfet ↗</a>
+
+    </nav>
+
+</header>
+
+<main>
+
+    <section class="contact-hero">
+
+        <span class="eyebrow">BİZİMLE İLETİŞİME GEÇ</span>
+
+        <h1>Birlikte yeni bir<br><span>hikâye başlatalım.</span></h1>
+
+        <p>
+
+            Sorularını, önerilerini veya sanatla ilgili düşüncelerini
+
+            bizimle paylaş. Seni dinlemekten mutluluk duyarız.
+
+        </p>
+
+    </section>
+
+    <section class="contact-section">
+
+        <div class="contact-info">
+
+            <span class="eyebrow">İLETİŞİM BİLGİLERİ</span>
+
+            <h2>Seninle tanışmak isteriz.</h2>
+
+            <p>
+
+                ARTORA hakkında merak ettiklerin veya
+
+                paylaşmak istediklerin için bize ulaşabilirsin.
+
+            </p>
+
+            <div class="contact-detail">
+
+                <span>✉</span>
+
+                <div>
+
+                    <h3>E-posta</h3>
+
+                    <p>info@artora.com</p>
+
+                </div>
+
+            </div>
+
+            <div class="contact-detail">
+
+                <span>⌖</span>
+
+                <div>
+
+                    <h3>Konum</h3>
+
+                    <p>İstanbul, Türkiye</p>
+
+                </div>
+
+            </div>
+
+            <div class="contact-detail">
+
+                <span>◷</span>
+
+                <div>
+
+                    <h3>Çalışma Saatleri</h3>
+
+                    <p>Hafta içi 09.00 - 18.00</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="contact-form-container">
+
+            <h2>Bize mesaj gönder</h2>
+
+            <form id="contactForm">
+
+                <div class="form-group">
+
+                    <label for="fullName">Ad Soyad</label>
+
+                    <input type="text" id="fullName"
+
+                        placeholder="Adınızı ve soyadınızı yazın"
+
+                        required>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="email">E-posta</label>
+
+                    <input type="email" id="email"
+
+                        placeholder="ornek@mail.com"
+
+                        required>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="subject">Konu</label>
+
+                    <select id="subject" required>
+
+                        <option value="">Konu seçiniz</option>
+
+                        <option value="Genel Bilgi">Genel Bilgi</option>
+
+                        <option value="Sanat Eserleri">Sanat Eserleri</option>
+
+                        <option value="Sanatçı Başvurusu">Sanatçı Başvurusu</option>
+
+                        <option value="İş Birliği">İş Birliği</option>
+
+                        <option value="Diğer">Diğer</option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="message">Mesajınız</label>
+
+                    <textarea id="message" rows="5"
+
+                        placeholder="Mesajınızı buraya yazın..."
+
+                        required></textarea>
+
+                </div>
+
+                <button type="submit" class="contact-submit">
+
+                    Mesajı Gönder ↗
+
+                </button>
+
+                <p id="formMessage" class="form-message" role="status" aria-live="polite"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer class="footer">
+
+    <a href="index.html" class="logo">ARTORA<span>.</span></a>
+
+    <p>Sanatın sınırlarını keşfet.</p>
+
+    <p class="copyright">
+
+        © 2026 ARTORA. Tüm hakları saklıdır.
+
+    </p>
+
+</footer>
+
+</body>
+
+</html>

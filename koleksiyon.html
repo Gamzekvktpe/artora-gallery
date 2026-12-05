@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Koleksiyon | ARTORA</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">ARTORA<span>.</span></a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Menüyü aç" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="koleksiyon.html" class="active">Koleksiyon</a></li>
+                <li><a href="sanatcilar.html">Sanatçılar</a></li>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+
+            <a href="iletisim.html" class="nav-button">Bizimle İletişime Geç ↗</a>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- KOLEKSIYON BASLIK -->
+        <section class="collection-hero">
+
+            <span class="eyebrow">ARTORA SANAT KOLEKSİYONU</span>
+
+            <h1>Sanatın farklı<br><span>yüzlerini keşfet.</span></h1>
+
+            <p>
+                Her eser kendine özgü bir hikâye taşır.
+                Koleksiyonumuzu keşfet, ilham veren sanat eserleriyle tanış.
+            </p>
+
+        </section>
+
+        <!-- ARAMA VE FILTRELEME -->
+        <section class="collection-section">
+
+            <div class="collection-toolbar">
+
+                <div class="search-box">
+                    <span>⌕</span>
+
+                    <input
+                        type="text"
+                        id="artSearch"
+                        placeholder="Eser veya sanatçı ara..."
+                        aria-label="Eser veya sanatçı ara">
+                </div>
+
+                <div class="filter-buttons">
+
+                    <button class="filter-btn active" data-filter="all">
+                        Tümü
+                    </button>
+
+                    <button class="filter-btn" data-filter="modern">
+                        Modern Sanat
+                    </button>
+
+                    <button class="filter-btn" data-filter="abstract">
+                        Soyut Sanat
+                    </button>
+
+                    <button class="filter-btn" data-filter="painting">
+                        Yağlı Boya
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- SONUC BILGISI -->
+            <div class="collection-info">
+                <h2>Sanat Koleksiyonu</h2>
+
+                <p id="resultCount">6 eser listeleniyor</p>
+            </div>
+
+            <!-- ESER KARTLARI -->
+            <div class="collection-grid" id="artGrid">
+
+                <article class="collection-card"
+                    data-category="modern"
+                    data-title="Modern Dreams"
+                    data-artist="Elena Morris">
+
+                    <div class="collection-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=800"
+                            alt="Renkli modern sanat tablosu">
+
+                        <button class="favorite-btn"
+                            data-favorite="modern-dreams"
+                            aria-label="Modern Dreams eserini favorilere ekle">
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="collection-details">
+                        <span>MODERN SANAT</span>
+                        <h3>Modern Dreams</h3>
+                        <p>Elena Morris</p>
+                    </div>
+
+                </article>
+
+
+                <article class="collection-card"
+                    data-category="abstract"
+                    data-title="Colors of Silence"
+                    data-artist="Daniel Brooks">
+
+                    <div class="collection-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=800"
+                            alt="Soyut sanat eseri">
+
+                        <button class="favorite-btn"
+                            data-favorite="colors-of-silence"
+                            aria-label="Colors of Silence eserini favorilere ekle">
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="collection-details">
+                        <span>SOYUT SANAT</span>
+                        <h3>Colors of Silence</h3>
+                        <p>Daniel Brooks</p>
+                    </div>
+
+                </article>
+
+
+                <article class="collection-card"
+                    data-category="painting"
+                    data-title="Nature's Memory"
+                    data-artist="Sofia Laurent">
+
+                    <div class="collection-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?w=800"
+                            alt="Doğa temalı yağlı boya tablo">
+
+                        <button class="favorite-btn"
+                            data-favorite="natures-memory"
+                            aria-label="Nature's Memory eserini favorilere ekle">
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="collection-details">
+                        <span>YAĞLI BOYA</span>
+                        <h3>Nature's Memory</h3>
+                        <p>Sofia Laurent</p>
+                    </div>
+
+                </article>
+
+
+                <article class="collection-card"
+                    data-category="abstract"
+                    data-title="Beyond the Lines"
+                    data-artist="Oliver James">
+
+                    <div class="collection-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1549490349-8643362247b5?w=800"
+                            alt="Renkli soyut sanat çalışması">
+
+                        <button class="favorite-btn"
+                            data-favorite="beyond-the-lines"
+                            aria-label="Beyond the Lines eserini favorilere ekle">
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="collection-details">
+                        <span>SOYUT SANAT</span>
+                        <h3>Beyond the Lines</h3>
+                        <p>Oliver James</p>
+                    </div>
+
+                </article>
+
+
+                <article class="collection-card"
+                    data-category="modern"
+                    data-title="Silent Emotions"
+                    data-artist="Emma Wilson">
+
+                    <div class="collection-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?w=800"
+                            alt="Modern sanat tablosu">
+
+                        <button class="favorite-btn"
+                            data-favorite="silent-emotions"
+                            aria-label="Silent Emotions eserini favorilere ekle">
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="collection-details">
+                        <span>MODERN SANAT</span>
+                        <h3>Silent Emotions</h3>
+                        <p>Emma Wilson</p>
+                    </div>
+
+                </article>
+
+
+                <article class="collection-card"
+                    data-category="painting"
+                    data-title="Golden Memories"
+                    data-artist="Lucas Martin">
+
+                    <div class="collection-image">
+
+                        <img
+                           src="https://images.unsplash.com/photo-1688902103965-2d37b4fc388a?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=80&w=1200" ?w=800"
+                            alt="Klasik tarzda sanat eseri">
+
+                        <button class="favorite-btn"
+                            data-favorite="golden-memories"
+                            aria-label="Golden Memories eserini favorilere ekle">
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="collection-details">
+                        <span>YAĞLI BOYA</span>
+                        <h3>Golden Memories</h3>
+                        <p>Lucas Martin</p>
+                    </div>
+
+                </article>
+
+            </div>
+
+            <!-- SONUC BULUNAMADI -->
+            <div class="no-results" id="noResults" hidden>
+                <h3>Aradığın eser bulunamadı.</h3>
+                <p>Başka bir kelime veya kategori deneyebilirsin.</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <a href="index.html" class="logo">ARTORA<span>.</span></a>
+
+        <p>Sanatın sınırlarını keşfet.</p>
+
+        <p class="copyright">
+            © 2026 ARTORA. Tüm hakları saklıdır.
+        </p>
+
+    </footer>
+
+</body>
+</html>
