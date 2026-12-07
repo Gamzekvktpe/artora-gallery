@@ -152,6 +152,7 @@ Projeyi bilgisayarda çalıştırmak için:
 ![ARTORA Ana Sayfa Mobil](images/anasayfamobil..png)
 
 ![ARTORA Koleksiyon Mobil](images/koleksiyonmobil.png)
+
 11. Geliştirici Bilgileri
 
 Geliştirici: Gamze Kavaktepe
